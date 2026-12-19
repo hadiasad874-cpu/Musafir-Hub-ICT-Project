@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Pakistan - Travel Destinations</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8f5;
+    color: #333;
+}
+
+header {
+    background: #075c3b;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+nav {
+    background: #06452e;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a8e6c1;
+}
+
+.hero {
+    height: 400px;
+    background: linear-gradient(
+        rgba(0,0,0,0.4),
+        rgba(0,0,0,0.4)
+    ), url("https://images.unsplash.com/photo-1595475038665-9c6a1b1e6f7a?w=1400");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 42px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-top: 15px;
+}
+
+.container {
+    padding: 40px 7%;
+}
+
+.container h2 {
+    text-align: center;
+    color: #075c3b;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.destinations {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card h3 {
+    color: #087448;
+    margin-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+footer {
+    background: #06452e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+button {
+    background: #087448;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #06452e;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🇵🇰 Explore Pakistan</h1>
+    <p>Discover the Beauty of Pakistan</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <div>
+        <h2>Welcome to Pakistan</h2>
+        <p>Explore Mountains, Valleys, Lakes and Historical Places</p>
+    </div>
+</section>
+
+<section class="container" id="destinations">
+
+<h2>Popular Travel Destinations</h2>
+
+<div class="destinations">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65c?w=600" alt="Hunza Valley">
+<div class="card-content">
+<h3>Hunza Valley</h3>
+<p>Hunza is famous for its beautiful mountains, peaceful environment and stunning natural scenery.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1566837945700-30057527ade0?w=600" alt="Skardu">
+<div class="card-content">
+<h3>Skardu</h3>
+<p>Skardu is known for its beautiful lakes, mountains and breathtaking landscapes.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600" alt="Naran Kaghan">
+<div class="card-content">
+<h3>Naran Kaghan</h3>
+<p>Naran Kaghan attracts visitors with green valleys, rivers, forests and scenic mountains.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600" alt="Islamabad">
+<div class="card-content">
+<h3>Islamabad</h3>
+<p>Pakistan's capital is famous for Faisal Mosque, Margalla Hills and beautiful parks.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1598977054780-2dc700fdc9d3?w=600" alt="Swat Valley">
+<div class="card-content">
+<h3>Swat Valley</h3>
+<p>Swat is a beautiful destination with green landscapes, rivers and mountain scenery.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=600" alt="Lahore">
+<div class="card-content">
+<h3>Lahore</h3>
+<p>Lahore is famous for its historical buildings, Badshahi Mosque and delicious food.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="container" id="about">
+<h2>About Pakistan</h2>
+<p style="text-align:center; line-height:1.8;">
+Pakistan is a beautiful country in South Asia.
+It has magnificent mountains, green valleys, deserts,
+historical landmarks and beautiful beaches.
+It is a wonderful destination for tourists and nature lovers.
+</p>
+</section>
+
+<footer id="contact">
+<h3>Explore Pakistan</h3>
+<p>Discover • Travel • Enjoy</p>
+<p>© 2026 Explore Pakistan. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
