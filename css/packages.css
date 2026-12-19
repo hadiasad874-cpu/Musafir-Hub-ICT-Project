@@ -1,0 +1,60 @@
+/* TABLE PAGE STYLING */
+
+        .packages-section {
+            padding: 50px 7%;
+            text-align: center;
+        }
+
+        .packages-section h2 {
+            color: #075c3b;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .packages-section p {
+            margin-bottom: 30px;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin-top: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+        }
+
+        th {
+            background-color: #075c3b;
+            color: white;
+            padding: 16px;
+        }
+
+        td {
+            padding: 15px;
+            border: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eaf5ee;
+        }
+
+        tr:hover {
+            background-color: #d5f5e3;
+        }
+
+        .book-btn {
+            display: inline-block;
+            background-color: #087448;
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .book-btn:hover {
+            background-color: #06452e;
+        }

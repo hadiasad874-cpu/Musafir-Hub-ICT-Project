@@ -9,89 +9,7 @@
 
     <link rel="stylesheet" href="css/style.css">
 
-    <style>
-        /* TABLE PAGE STYLING */
-
-        .packages-section {
-            padding: 50px 7%;
-            text-align: center;
-        }
-
-        .packages-section h2 {
-            color: #075c3b;
-            font-size: 32px;
-            margin-bottom: 15px;
-        }
-
-        .packages-section p {
-            margin-bottom: 30px;
-        }
-
-        .table-container {
-            overflow-x: auto;
-            margin-top: 25px;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            background-color: white;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
-        }
-
-        th {
-            background-color: #075c3b;
-            color: white;
-            padding: 16px;
-        }
-
-        td {
-            padding: 15px;
-            border: 1px solid #ddd;
-        }
-
-        tr:nth-child(even) {
-            background-color: #eaf5ee;
-        }
-
-        tr:hover {
-            background-color: #d5f5e3;
-        }
-
-        .book-btn {
-            display: inline-block;
-            background-color: #087448;
-            color: white;
-            padding: 8px 15px;
-            text-decoration: none;
-            border-radius: 5px;
-        }
-
-        .book-btn:hover {
-            background-color: #06452e;
-        }
-
-        /* NAVIGATION BAR */
-
-nav {
-    background-color: #06452e;
-    padding: 15px;
-    text-align: center;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 15px;
-    font-weight: bold;
-    font-size: 16px;
-}
-
-nav a:hover {
-    color: #a8e6c1;
-}
-
-    </style>
+    <link rel="stylesheet" href="css/packages.css">
 
 </head>
 
@@ -99,18 +17,17 @@ nav a:hover {
 
     <!-- HEADER -->
     <header>
-        <h1>🇵🇰 Musafir Hub</h1>
-        <p>Explore Pakistan, Discover Adventure!</p>
-    </header>
-
-    <!-- NAVIGATION BAR -->
-    <nav>
-        <a href="../index.html">Home</a>
-        <a href="destinations.html">Destinations</a>
-        <a href="packages.html">Travel Packages</a>
-        <a href="booking.html">Bookings</a>
-        <a href="about.html">About</a>
+    <nav aria-label="Main navigation">
+        <h1><a class="logo" href="index.html">Musafir Hub</a></h1>
+        <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pages/destinations.html">Destinations</a></li>
+                <li><a href="pages/booking.html">Booking</a></li>
+                <li><a href="packages.html" aria-current="page">Travel Packages</a></li>
+                <li><a href="about.html">About Us</a></li>
+        </ul>
     </nav>
+</header>
 
     <!-- TRAVEL PACKAGES SECTION -->
     <section class="packages-section">
@@ -140,7 +57,7 @@ nav a:hover {
                     <td>5 Days</td>
                     <td>Adventure</td>
                     <td>Rs. 25,000</td>
-                    <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    <td><a href="pages/booking.html" class="book-btn">Book Now</a></td>
                 </tr>
 
                 <tr>
@@ -148,7 +65,7 @@ nav a:hover {
                     <td>6 Days</td>
                     <td>Nature</td>
                     <td>Rs. 35,000</td>
-                    <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    <td><a href="pages/booking.html" class="book-btn">Book Now</a></td>
                 </tr>
 
                 <tr>
@@ -156,7 +73,7 @@ nav a:hover {
                     <td>4 Days</td>
                     <td>Family</td>
                     <td>Rs. 20,000</td>
-                    <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    <td><a href="pages/booking.html" class="book-btn">Book Now</a></td>
                 </tr>
 
                 <tr>
@@ -164,7 +81,7 @@ nav a:hover {
                     <td>3 Days</td>
                     <td>Sightseeing</td>
                     <td>Rs. 18,000</td>
-                    <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    <td><a href="pages/booking.html" class="book-btn">Book Now</a></td>
                 </tr>
 
                 <tr>
@@ -172,7 +89,7 @@ nav a:hover {
                     <td>2 Days</td>
                     <td>City Tour</td>
                     <td>Rs. 12,000</td>
-                    <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    <td><a href="pages/booking.html" class="book-btn">Book Now</a></td>
                 </tr>
 
                 <tr>
@@ -180,7 +97,7 @@ nav a:hover {
                     <td>3 Days</td>
                     <td>Historical</td>
                     <td>Rs. 15,000</td>
-                    <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    <td><a href="pages/booking.html" class="book-btn">Book Now</a></td>
                 </tr>
 
             </table>
