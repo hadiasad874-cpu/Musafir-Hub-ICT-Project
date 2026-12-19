@@ -225,3 +225,44 @@ footer {
         max-width: 350px;
     }
 }
+
+
+/* Shared navigation and destination cards */
+nav h1 a.logo {
+    color: white;
+    text-decoration: none;
+}
+nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+.destinations .destination-container,
+.destinations > .destinations {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+    gap: 20px;
+    padding: 0;
+}
+.destinations .card {
+    overflow: hidden;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+.destinations .card img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+.destinations .card h3 {
+    color: #145a32;
+    margin: 14px 16px 5px;
+}
+.destinations .card p {
+    margin: 0 16px 16px;
+}
+.destinations .card-content p {
+    margin-bottom: 16px;
+}
