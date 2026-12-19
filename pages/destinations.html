@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Explore Pakistan - Travel Destinations</title>
+<title>Explore Pakistan | Travel Destinations</title>
 
 <style>
 * {
@@ -15,51 +15,56 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f4f8f5;
+    background: #f2f7f4;
     color: #333;
 }
 
 header {
     background: #075c3b;
     color: white;
-    padding: 22px;
+    padding: 25px;
     text-align: center;
 }
 
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
 nav {
-    background: #06452e;
-    padding: 15px;
+    background: #043e29;
+    padding: 17px;
     text-align: center;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 15px;
+    margin: 12px;
     font-weight: bold;
 }
 
 nav a:hover {
-    color: #a8e6c1;
+    color: #9bf0b9;
 }
 
 .hero {
-    height: 400px;
+    height: 420px;
     background: linear-gradient(
-        rgba(0,0,0,0.4),
-        rgba(0,0,0,0.4)
-    ), url("https://images.unsplash.com/photo-1595475038665-9c6a1b1e6f7a?w=1400");
+        rgba(0,0,0,.4),
+        rgba(0,0,0,.4)
+    ), url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1400");
     background-size: cover;
     background-position: center;
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     text-align: center;
     color: white;
 }
 
 .hero h2 {
-    font-size: 42px;
+    font-size: 45px;
 }
 
 .hero p {
@@ -68,14 +73,14 @@ nav a:hover {
 }
 
 .container {
-    padding: 40px 7%;
+    padding: 45px 7%;
 }
 
 .container h2 {
     text-align: center;
     color: #075c3b;
-    margin-bottom: 30px;
     font-size: 30px;
+    margin-bottom: 35px;
 }
 
 .destinations {
@@ -88,17 +93,18 @@ nav a:hover {
     background: white;
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
-    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,.12);
+    transition: .3s;
 }
 
 .card:hover {
     transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.2);
 }
 
 .card img {
     width: 100%;
-    height: 200px;
+    height: 210px;
     object-fit: cover;
 }
 
@@ -108,7 +114,8 @@ nav a:hover {
 
 .card h3 {
     color: #087448;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
+    font-size: 21px;
 }
 
 .card p {
@@ -116,26 +123,29 @@ nav a:hover {
     font-size: 14px;
 }
 
+.about {
+    background: #e0f1e7;
+    padding: 40px;
+    text-align: center;
+    line-height: 1.8;
+}
+
 footer {
-    background: #06452e;
+    background: #043e29;
     color: white;
     text-align: center;
-    padding: 25px;
-    margin-top: 30px;
+    padding: 30px;
 }
 
-button {
-    background: #087448;
-    color: white;
-    border: none;
-    padding: 10px 18px;
-    margin-top: 15px;
-    border-radius: 5px;
-    cursor: pointer;
-}
+@media(max-width:600px) {
+    .hero h2 {
+        font-size: 30px;
+    }
 
-button:hover {
-    background: #06452e;
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
 }
 </style>
 </head>
@@ -157,79 +167,194 @@ button:hover {
 <section class="hero" id="home">
     <div>
         <h2>Welcome to Pakistan</h2>
-        <p>Explore Mountains, Valleys, Lakes and Historical Places</p>
+        <p>Explore the Beauty, Culture and Wonders of Pakistan</p>
     </div>
 </section>
 
 <section class="container" id="destinations">
 
-<h2>Popular Travel Destinations</h2>
+<h2>🌍 Popular Travel Destinations</h2>
 
 <div class="destinations">
 
+<!-- 1 -->
 <div class="card">
 <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65c?w=600" alt="Hunza Valley">
 <div class="card-content">
 <h3>Hunza Valley</h3>
-<p>Hunza is famous for its beautiful mountains, peaceful environment and stunning natural scenery.</p>
+<p>Hunza is famous for its beautiful mountains, peaceful environment, Attabad Lake and stunning natural scenery.</p>
 </div>
 </div>
 
+<!-- 2 -->
 <div class="card">
 <img src="https://images.unsplash.com/photo-1566837945700-30057527ade0?w=600" alt="Skardu">
 <div class="card-content">
 <h3>Skardu</h3>
-<p>Skardu is known for its beautiful lakes, mountains and breathtaking landscapes.</p>
+<p>Skardu is known for its beautiful lakes, cold deserts, mountains and breathtaking landscapes.</p>
 </div>
 </div>
 
+<!-- 3 -->
 <div class="card">
-<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600" alt="Naran Kaghan">
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600" alt="Naran">
 <div class="card-content">
 <h3>Naran Kaghan</h3>
-<p>Naran Kaghan attracts visitors with green valleys, rivers, forests and scenic mountains.</p>
+<p>A beautiful destination featuring green valleys, rivers, forests and the famous Saif-ul-Malook Lake.</p>
 </div>
 </div>
 
+<!-- 4 -->
 <div class="card">
 <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600" alt="Islamabad">
 <div class="card-content">
 <h3>Islamabad</h3>
-<p>Pakistan's capital is famous for Faisal Mosque, Margalla Hills and beautiful parks.</p>
+<p>Pakistan's capital is famous for Faisal Mosque, Margalla Hills, Daman-e-Koh and beautiful parks.</p>
 </div>
 </div>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1598977054780-2dc700fdc9d3?w=600" alt="Swat Valley">
-<div class="card-content">
-<h3>Swat Valley</h3>
-<p>Swat is a beautiful destination with green landscapes, rivers and mountain scenery.</p>
-</div>
-</div>
-
+<!-- 5 -->
 <div class="card">
 <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=600" alt="Lahore">
 <div class="card-content">
 <h3>Lahore</h3>
-<p>Lahore is famous for its historical buildings, Badshahi Mosque and delicious food.</p>
+<p>Lahore is famous for Badshahi Mosque, Lahore Fort, Shalimar Gardens and delicious traditional food.</p>
+</div>
+</div>
+
+<!-- 6 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1598977054780-2dc700fdc9d3?w=600" alt="Swat">
+<div class="card-content">
+<h3>Swat Valley</h3>
+<p>Known as the Switzerland of Pakistan, Swat features green landscapes, rivers and mountains.</p>
+</div>
+</div>
+
+<!-- 7 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Murree">
+<div class="card-content">
+<h3>Murree</h3>
+<p>Murree is a popular hill station famous for snowfall, pine forests, Mall Road and mountain views.</p>
+</div>
+</div>
+
+<!-- 8 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=600" alt="Fairy Meadows">
+<div class="card-content">
+<h3>Fairy Meadows</h3>
+<p>A breathtaking destination offering spectacular views of Nanga Parbat and beautiful green meadows.</p>
+</div>
+</div>
+
+<!-- 9 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600" alt="Gilgit">
+<div class="card-content">
+<h3>Gilgit</h3>
+<p>Gilgit is surrounded by magnificent mountains and is a gateway to some of Pakistan's most beautiful valleys.</p>
+</div>
+</div>
+
+<!-- 10 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=600" alt="Neelum Valley">
+<div class="card-content">
+<h3>Neelum Valley</h3>
+<p>Located in Azad Kashmir, Neelum Valley is famous for forests, rivers, waterfalls and green mountains.</p>
+</div>
+</div>
+
+<!-- 11 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=600" alt="Mohenjo Daro">
+<div class="card-content">
+<h3>Mohenjo-Daro</h3>
+<p>Explore the ancient Indus Valley Civilization and discover one of the world's most important archaeological sites.</p>
+</div>
+</div>
+
+<!-- 12 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Hunza Attabad Lake">
+<div class="card-content">
+<h3>Attabad Lake</h3>
+<p>A stunning turquoise lake in Hunza, famous for boating, beautiful scenery and surrounding mountains.</p>
+</div>
+</div>
+
+<!-- 13 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=600" alt="Gwadar">
+<div class="card-content">
+<h3>Gwadar</h3>
+<p>Gwadar is a coastal city in Balochistan famous for its beaches, blue sea and beautiful coastline.</p>
+</div>
+</div>
+
+<!-- 14 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=600" alt="Khewra Salt Mine">
+<div class="card-content">
+<h3>Khewra Salt Mine</h3>
+<p>Discover one of the world's oldest and largest salt mines, located in Punjab.</p>
+</div>
+</div>
+
+<!-- 15 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=600" alt="Ziarat">
+<div class="card-content">
+<h3>Ziarat</h3>
+<p>Ziarat in Balochistan is known for its beautiful juniper forests, peaceful surroundings and cool climate.</p>
+</div>
+</div>
+
+<!-- 16 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=600" alt="Shogran">
+<div class="card-content">
+<h3>Shogran</h3>
+<p>Shogran is a beautiful hill station in Kaghan Valley with green meadows and stunning mountain views.</p>
+</div>
+</div>
+
+<!-- 17 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Chitral">
+<div class="card-content">
+<h3>Chitral</h3>
+<p>Chitral is famous for its scenic valleys, traditional culture, mountain landscapes and Kalash villages.</p>
+</div>
+</div>
+
+<!-- 18 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600" alt="Bahawalpur">
+<div class="card-content">
+<h3>Bahawalpur</h3>
+<p>Bahawalpur is famous for Noor Mahal, Derawar Fort and the beautiful Cholistan Desert.</p>
 </div>
 </div>
 
 </div>
 </section>
 
-<section class="container" id="about">
-<h2>About Pakistan</h2>
-<p style="text-align:center; line-height:1.8;">
+<section class="about" id="about">
+<h2>About Pakistan 🇵🇰</h2>
+<p>
 Pakistan is a beautiful country in South Asia.
 It has magnificent mountains, green valleys, deserts,
-historical landmarks and beautiful beaches.
-It is a wonderful destination for tourists and nature lovers.
+historical landmarks, lakes and beautiful beaches.
+From the northern mountains to the southern coastline,
+Pakistan offers unforgettable travel experiences.
 </p>
 </section>
 
 <footer id="contact">
-<h3>Explore Pakistan</h3>
+<h2>Explore Pakistan</h2>
 <p>Discover • Travel • Enjoy</p>
 <p>© 2026 Explore Pakistan. All Rights Reserved.</p>
 </footer>
