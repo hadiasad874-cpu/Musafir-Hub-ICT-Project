@@ -1,0 +1,246 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.55;
+    background: #f3f6f4;
+    color: #203732;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 6%;
+    background: #fff;
+    border-bottom: 1px solid #dce6e1;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #164b40;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.brand strong {
+    color: #b36a19;
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    color: #fff;
+    background: #164b40;
+    border-radius: 12px;
+}
+
+.brand-mark svg {
+    width: 34px;
+    height: 34px;
+}
+
+.site-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.site-header nav a {
+    color: #25483f;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+}
+
+.site-header nav a:hover,
+.site-header nav .current {
+    background: #e0eee7;
+    color: #12483a;
+}
+
+.hero {
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    padding: 36px 6%;
+    color: white;
+    background: #173e46 url("../images/northern-valley.svg") center center / cover no-repeat;
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.eyebrow {
+    margin: 0 0 8px;
+    font-size: 0.75rem;
+    letter-spacing: 0.16em;
+    font-weight: bold;
+    color: #ffdb8c;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+}
+
+.hero-content > p:last-child {
+    max-width: 440px;
+    font-size: 1.1rem;
+    color: #e3f0ed;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(230px, 1fr);
+    gap: 22px;
+    max-width: 1120px;
+    margin: 28px auto;
+    padding: 0 20px;
+    align-items: start;
+}
+
+.form-card, .trip-card {
+    border-radius: 16px;
+    padding: 26px;
+    box-shadow: 0 8px 24px rgba(22, 60, 48, 0.09);
+}
+
+.form-card {
+    background: #fff;
+    border: 1px solid #dce6e1;
+}
+
+.dark {
+    color: #27745e;
+}
+
+h2 {
+    margin: 0 0 6px;
+    line-height: 1.2;
+}
+
+.intro {
+    margin: 0 0 20px;
+    color: #52655e;
+}
+
+.field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.field {
+    min-width: 0;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+label span {
+    color: #60726a;
+    font-weight: normal;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #b9ccc2;
+    border-radius: 8px;
+    background: #fbfdfb;
+    color: #203732;
+    font: inherit;
+}
+
+input:focus, select:focus, textarea:focus, button:focus-visible, a:focus-visible {
+    outline: 3px solid #dda74e;
+    outline-offset: 2px;
+}
+
+button {
+    border: 0;
+    border-radius: 24px;
+    background: #185343;
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    padding: 11px 22px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #246d58;
+}
+
+.trip-card {
+    background: linear-gradient(145deg, #205c4c, #163c37);
+    color: #fff;
+}
+
+.trip-card > p:not(.eyebrow) {
+    color: #e0eee8;
+}
+
+.trip-divider {
+    height: 1px;
+    background: #649287;
+    margin: 18px 0;
+}
+
+.trip-tip, .demo-note {
+    font-size: 0.9rem;
+}
+
+.demo-note {
+    color: #596c63;
+    margin-bottom: 0;
+}
+
+.confirmation {
+    margin-top: 16px;
+    padding: 12px;
+    background: #e1f3e8;
+    border-left: 4px solid #287653;
+    border-radius: 6px;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 18px;
+    color: #e5f1eb;
+    background: #164b40;
+}
+
+@media (max-width: 760px) {
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .content, .field-row {
+        grid-template-columns: 1fr;
+    }
+    .hero {
+        min-height: 240px;
+        background-position: 58% center;
+    }
+    .form-card, .trip-card {
+        padding: 18px;
+    }
+}

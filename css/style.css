@@ -1,0 +1,227 @@
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+header {
+    background-color: #145a32;
+    color: white;
+    padding: 18px 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h1 {
+    font-size: 28px;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #a9dfbf;
+}
+
+/* HOMEPAGE HERO SECTION */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.45),
+    rgba(0, 0, 0, 0.45)),
+    url("../images/hunza.jpg");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 450px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background-color: #27ae60;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #1e8449;
+}
+
+/* INTRODUCTION SECTION */
+.intro {
+    text-align: center;
+    padding: 50px 10%;
+}
+
+.intro h2 {
+    color: #145a32;
+    margin-bottom: 15px;
+}
+
+/* DESTINATIONS SECTION */
+.destinations {
+    text-align: center;
+    padding: 40px 5%;
+}
+
+.destinations h2 {
+    color: #145a32;
+    margin-bottom: 25px;
+}
+
+.destination-card {
+    display: inline-block;
+    width: 280px;
+    background-color: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* TEAM SECTION */
+.team {
+    text-align: center;
+    padding: 40px 10%;
+    background-color: #eafaf1;
+}
+
+.team h2 {
+    color: #145a32;
+    margin-bottom: 15px;
+}
+
+/* ABOUT US SECTION */
+.about {
+    text-align: center;
+    padding: 60px 12%;
+    background-color: white;
+}
+
+.about h2 {
+    color: #145a32;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+/* MISSION SECTION */
+.mission {
+    text-align: center;
+    padding: 45px 12%;
+    background-color: #eafaf1;
+}
+
+.mission h2 {
+    color: #145a32;
+    margin-bottom: 15px;
+}
+
+/* WHY CHOOSE US SECTION */
+.why-us {
+    padding: 45px 12%;
+    text-align: center;
+}
+
+.why-us h2 {
+    color: #145a32;
+    margin-bottom: 20px;
+}
+
+.why-us ul {
+    display: inline-block;
+    text-align: left;
+}
+
+.why-us li {
+    margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+    background-color: #145a32;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .destination-card {
+        width: 90%;
+        max-width: 350px;
+    }
+}
